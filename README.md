@@ -77,6 +77,11 @@ every commit type has its own flag (`--feat`, `--fix`, `--chore`, `--docs`, …)
 standing for `--type=<type>`. When the same prompt is answered twice, the last
 flag wins.
 
+The version to bump comes from `package.json`, `composer.json`, a `VERSION`
+file, or else the latest plain `vX.Y.Z` (or `X.Y.Z`) git tag. Per-package tags
+of a monorepo (`learn-v0.2.0`) are not bumped: with only those, the step says
+so and skips — tag such releases by hand.
+
 ```bash
 birb review 42                       # Review PR #42 (senior-engineer persona)
 birb review 42 --persona=security    # security / perf / ux / senior
@@ -155,8 +160,9 @@ rebase.
 
 ## Manual verification
 
-There is no automated test suite. To exercise the new flow safely, use a
-throwaway PR in a personal repo:
+`make test` covers the version-bump step (which tag is read, how it is
+bumped). The rest needs GitHub; to exercise it safely, use a throwaway PR in
+a personal repo:
 
 | Scenario | Command | Expected |
 |---|---|---|

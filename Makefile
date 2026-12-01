@@ -32,4 +32,7 @@ uninstall:
 list:
 	@ls -1 libexec/ | sed 's/^birb-/  birb /'
 
-.PHONY: install uninstall list
+test:
+	@for t in tests/*.sh; do bash "$$t" || exit 1; done
+
+.PHONY: install uninstall list test
