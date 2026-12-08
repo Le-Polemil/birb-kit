@@ -52,6 +52,6 @@ Propose 2-3 options courtes.
 Instantané ; la vérité reste dans GitHub (`gh pr list`, `git tag`).
 
 - **Livré** : dernier tag v0.6.1. Derniers merges : `birb merge` sans plantage sur les tags par paquet (#12), version tirée du dernier tag et type de commit « design » (#11), recherche des items de projet par PR/issue (#10), `--no-delete` et raccourcis `--feat`/`--patch` (#9), détection des branches empilées portant des commits squashés (#8), réponses pré-saisies aux invites (#7).
-- **En cours** : aucune PR ouverte. Une branche distante `fix/stacked-squash-phantom-conflicts`, sans PR.
+- **En cours** : aucune PR ouverte.
 - **Attention** : le README décrit `birb review`, mais `libexec/birb-review` n'est pas sur `main`.
 - **Backlog** : aucune issue ouverte.
